@@ -168,7 +168,7 @@ All visual interfaces are captured and maintained in the repository under [`docs
 
 ### 1. Share via Live GitHub Pages (Zero-Install Online Review)
 Anyone on desktop or mobile can instantly test and review the live platform without installing Node or running local servers:
-👉 **[https://kiru6006.github.io/vetri-tvk-legal-agent/](https://kiru6006.github.io/vetri-tvk-legal-agent/)**
+👉 **[https://kiru6006.github.io/govt-cases-advocates/](https://kiru6006.github.io/govt-cases-advocates/)**
 
 *(To enable GitHub Pages in your repo: go to **Settings > Pages > Build and deployment > Source: GitHub Actions**)*.
 
